@@ -1,0 +1,212 @@
+body {
+    font-family: 'Poppins', sans-serif; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    background-color:#222222;
+    color: white;
+    margin: 0;
+  }
+  
+  
+  .btn{
+    width: 140px;
+    padding: 15px;
+    display: block;
+    border-radius: 30px;
+    color: #ffffff;
+    font-size: 18px;
+    border: none;
+    background-image: linear-gradient(to right, #11998e,#38ef7d);
+    cursor: pointer;
+    margin: 20px 0;
+  }
+  
+  .btn:hover {
+    background-position: right centers;
+  }
+  
+  .menu {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .row{
+    display: flex;
+    flex-direction: row;
+  }
+  
+  
+  
+  
+  .form__field {
+    font-family: inherit;
+    width: 40%;
+    border: 0;
+    border-bottom: 2px solid #9b9b9b;
+    outline: 0;
+    font-size: 1.3rem;
+    color: #ffffff;
+    padding: 0;
+    background: transparent;
+    transition: border-color 0.2s;
+  
+    &::placeholder {
+      color: transparent;
+    }
+  
+    &:placeholder-shown ~ .form__label {
+      font-size: 1.3rem;
+      cursor: text;
+      top: 20px;
+    }
+  }
+  
+  .form__label, label {
+  
+    transition: 0.2s;
+    font-size: 1rem;
+    color: #9b9b9b;
+  }
+  
+  .form__field:focus {
+    ~ .form__label {
+      display: block;
+      transition: 0.2s;
+      font-size: 1rem;
+      color: #11998e;
+      font-weight:700;    
+    }
+    padding-bottom: 6px;  
+    font-weight: 700;
+    border-width: 3px;
+    border-image: linear-gradient(to right, #11998e,#38ef7d);
+    border-image-slice: 1;
+  }
+  /* reset input */
+  .form__field{
+    &:required,&:invalid { box-shadow:none; }
+  }
+  
+  a{
+    color:#9b9b9b;
+  }
+  
+  
+  
+  
+  
+  /* Общие стили */
+  
+  
+  
+  .container {
+    width: 40%;
+    margin: 0 auto;
+    padding: 30px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+  }
+  
+  h2 {
+    margin-top: 10px;
+  }
+  
+  /* Шапка */
+  
+  header {
+    background-color: #1b1b1b; /* Голубая шапка */
+    text-align: center;
+    width: 100%;
+  }
+  
+  .header-desc {
+    color: #1a1a1a;
+    margin: 5px 0;
+  }
+  
+  /* Форма регистрации */
+  
+  .main-section {
+    padding: 30px 0;
+  }
+  
+  
+  
+  .form {
+    margin: 0;
+  }
+  
+  .box-input {
+    margin-bottom: 15px;
+  }
+  
+  
+  .error {
+    color: #ff4d4d;
+    font-size: 12px;
+  }
+  
+  .captcha {
+    margin-top: 15px;
+  }
+  
+  .captcha-img-btn {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+  }
+  
+  .captcha__image {
+    margin-right: 8px;
+  }
+  
+  
+  
+  
+  .out {
+    border: 2px solid #11998e;
+    display: inline-block;
+    padding: 8px 15px;
+    margin: 8px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    color:#11998e;
+    text-align: center;
+  }
+  
+  .out:hover {
+    background-color: #11998e9f;
+    color: #1b1b1b;
+  }
+  
+  /* Футер */
+  
+  footer, .footer2 {
+    background-color: #1b1b1b;
+    text-align: center;
+    width: 100%;
+  }
+  
+  .footer2 {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #1b1b1b;
+    padding: 15px 0;
+    text-align: center;
+  }
+  
+  
+  footer p {
+    margin: 0;
+  }
+  

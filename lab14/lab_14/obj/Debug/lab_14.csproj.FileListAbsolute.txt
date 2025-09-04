@@ -1,0 +1,22 @@
+D:\projects\BSTU\6\kmzi\labs\12-13\12-15\lw14\lw14\lab_14\bin\Debug\lab_14.exe.config
+D:\projects\BSTU\6\kmzi\labs\12-13\12-15\lw14\lw14\lab_14\bin\Debug\lab_14.exe
+D:\projects\BSTU\6\kmzi\labs\12-13\12-15\lw14\lw14\lab_14\bin\Debug\lab_14.pdb
+D:\projects\BSTU\6\kmzi\labs\12-13\12-15\lw14\lw14\lab_14\obj\Debug\lab_14.csproj.AssemblyReference.cache
+D:\projects\BSTU\6\kmzi\labs\12-13\12-15\lw14\lw14\lab_14\obj\Debug\lab_14.csproj.SuggestedBindingRedirects.cache
+D:\projects\BSTU\6\kmzi\labs\12-13\12-15\lw14\lw14\lab_14\obj\Debug\lab_14.Form1.resources
+D:\projects\BSTU\6\kmzi\labs\12-13\12-15\lw14\lw14\lab_14\obj\Debug\lab_14.Properties.Resources.resources
+D:\projects\BSTU\6\kmzi\labs\12-13\12-15\lw14\lw14\lab_14\obj\Debug\lab_14.csproj.GenerateResource.cache
+D:\projects\BSTU\6\kmzi\labs\12-13\12-15\lw14\lw14\lab_14\obj\Debug\lab_14.csproj.CoreCompileInputs.cache
+D:\projects\BSTU\6\kmzi\labs\12-13\12-15\lw14\lw14\lab_14\obj\Debug\lab_14.exe
+D:\projects\BSTU\6\kmzi\labs\12-13\12-15\lw14\lw14\lab_14\obj\Debug\lab_14.pdb
+C:\Users\Пользователь\OneDrive\Рабочий стол\uni\6-sem\ИБ\lab14\lab_14\bin\Debug\lab_14.exe.config
+C:\Users\Пользователь\OneDrive\Рабочий стол\uni\6-sem\ИБ\lab14\lab_14\bin\Debug\lab_14.exe
+C:\Users\Пользователь\OneDrive\Рабочий стол\uni\6-sem\ИБ\lab14\lab_14\bin\Debug\lab_14.pdb
+C:\Users\Пользователь\OneDrive\Рабочий стол\uni\6-sem\ИБ\lab14\lab_14\obj\Debug\lab_14.csproj.AssemblyReference.cache
+C:\Users\Пользователь\OneDrive\Рабочий стол\uni\6-sem\ИБ\lab14\lab_14\obj\Debug\lab_14.csproj.SuggestedBindingRedirects.cache
+C:\Users\Пользователь\OneDrive\Рабочий стол\uni\6-sem\ИБ\lab14\lab_14\obj\Debug\lab_14.Form1.resources
+C:\Users\Пользователь\OneDrive\Рабочий стол\uni\6-sem\ИБ\lab14\lab_14\obj\Debug\lab_14.Properties.Resources.resources
+C:\Users\Пользователь\OneDrive\Рабочий стол\uni\6-sem\ИБ\lab14\lab_14\obj\Debug\lab_14.csproj.GenerateResource.cache
+C:\Users\Пользователь\OneDrive\Рабочий стол\uni\6-sem\ИБ\lab14\lab_14\obj\Debug\lab_14.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\OneDrive\Рабочий стол\uni\6-sem\ИБ\lab14\lab_14\obj\Debug\lab_14.exe
+C:\Users\Пользователь\OneDrive\Рабочий стол\uni\6-sem\ИБ\lab14\lab_14\obj\Debug\lab_14.pdb

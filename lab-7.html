@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DES Encryption and Decryption</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.0.0/crypto-js.min.js"></script>
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+    <h1>DES Encryption and Decryption</h1>
+    <label>Текст для шифровки/дешифровки</label>
+    <textarea id="inputText" class="form__field" placeholder="Enter text to encrypt/decrypt"></textarea><br>
+    <div class="container">
+        <button onclick="encrypt()" class="btn">Encrypt</button>
+    <button onclick="decrypt()" class="btn">Decrypt</button>
+    </div>
+    
+    <h2>Encrypted Text:</h2>
+    <textarea id="encryptedText" rows="4" cols="50" readonly></textarea><br>
+    <h2>Decrypted Text:</h2>
+    <textarea id="decryptedText" rows="4" cols="50" readonly></textarea><br>
+    <h2>Analysis:</h2>
+    <p id="analysis"></p>
+    <script>
+        function encrypt() {
+            var inputText = document.getElementById("inputText").value;
+            var key = CryptoJS.enc.Utf8.parse("SINYAVSK VALERIYA");
+            var encrypted = CryptoJS.DES.encrypt(inputText, key, {
+                mode: CryptoJS.mode.ECB,
+                padding: CryptoJS.pad.Pkcs7
+            });
+            document.getElementById("encryptedText").value = encrypted.toString();
+            analyze();
+        }
+
+        function decrypt() {
+            var encryptedText = document.getElementById("encryptedText").value;
+            var key = CryptoJS.enc.Utf8.parse("SINYAVSK VALERIYA");
+            var decrypted = CryptoJS.DES.decrypt(encryptedText, key, {
+                mode: CryptoJS.mode.ECB,
+                padding: CryptoJS.pad.Pkcs7
+            });
+            document.getElementById("decryptedText").value = decrypted.toString(CryptoJS.enc.Utf8);
+            analyze();
+        }
+
+        // анализ "лавинный эффект"
+        function analyze() {
+            var originalText = document.getElementById("inputText").value;
+            var encryptedText = document.getElementById("encryptedText").value;
+            var changes = 0;
+            for (var i = 0; i < originalText.length; i++) {
+                if (originalText[i] !== encryptedText[i]) {
+                    changes++;
+                }
+            }
+            var analysisResult = "Changes from original text: " + changes;
+            document.getElementById("analysis").innerText = analysisResult;
+        }
+    </script>
+</body>
+
+</html>
